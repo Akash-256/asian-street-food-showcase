@@ -1,0 +1,517 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 18px 40px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffcc33;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffcc33;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 95vh;
+  background: url('https://i.pinimg.com/1200x/3f/6b/10/3f6b1057bac35ee8a22cb319325e1e53.jpg') 
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 20px;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.65);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: #ffcc33;
+}
+
+.hero-content p {
+  color: #ddd;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.primary {
+  background: #ffcc33;
+  color: #000;
+}
+
+.primary:hover {
+  background: #ffdd66;
+}
+
+.secondary {
+  border: 1px solid #ffcc33;
+  color: #ffcc33;
+  margin-left: 10px;
+}
+
+.secondary:hover {
+  background: #ffcc33;
+  color: #000;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  color: #ffcc33;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+/* FEATURED GRID */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.food-card {
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.food-image {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+}
+
+.food-content {
+  padding: 15px;
+  text-align: left;
+}
+
+.food-content h3 {
+  color: #ffcc33;
+}
+
+.food-content p {
+  margin: 8px 0;
+  color: #ddd;
+}
+
+.tag {
+  font-size: 12px;
+  background: #ffcc33;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: #000;
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 12px;
+}
+
+/* HOVER EFFECTS */
+.hover-zoom:hover {
+  transform: scale(1.03);
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+}
+
+/* COUNTRY GRID */
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.country-card {
+  padding: 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: 0.3s;
+}
+
+.country-card:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.country-card h3 {
+  margin: 10px 0;
+  color: #ffcc33;
+}
+
+/* COUNTRY FLAGS (Simple Circle Placeholders) */
+.country-flag {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: auto;
+  background-size: cover;
+  background-position: center;
+}
+
+.flag-india { background-image: url('https://flagcdn.com/w80/in.png'); }
+.flag-japan { background-image: url('https://flagcdn.com/w80/jp.png'); }
+.flag-china { background-image: url('https://flagcdn.com/w80/cn.png'); }
+.flag-thailand { background-image: url('https://flagcdn.com/w80/th.png'); }
+.flag-korea { background-image: url('https://flagcdn.com/w80/kr.png'); }
+.flag-vietnam { background-image: url('https://flagcdn.com/w80/vn.png'); }
+
+/* ABOUT SECTION */
+.about-content {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.7;
+  color: #ddd;
+  margin-top: 20px;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+/* FOOTER */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #000;
+  color: #ffcc33;
+  margin-top: 40px;
+}
+
+/* DIVIDER */
+.divider {
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #ffcc33, transparent);
+  margin: 60px 0;
+  opacity: 0.4;
+}
+
+/* BACK TO TOP BUTTON */
+.back-to-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  color: #ffcc33;
+  padding: 10px 15px;
+  font-size: 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  z-index: 999;
+}
+
+.back-to-top:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.2);
+}
+
+/* FOOTER ICONS */
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.footer-icons .icon {
+  width: 28px;
+  filter: brightness(0) invert(1);
+  transition: 0.3s;
+}
+
+.footer-icons .icon:hover {
+  transform: scale(1.15);
+  filter: drop-shadow(0 0 5px #ffcc33);
+}
+
+/* NAVBAR ACTIVE */
+.nav-link.active {
+  color: #ffcc33 !important;
+  border-bottom: 2px solid #ffcc33;
+  padding-bottom: 4px;
+}
+
+/* SCROLL ANIMATIONS */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.8s ease;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* PREMIUM GLOW FOR ALL CARDS */
+.food-card,
+.country-card,
+.speaker-card,
+.schedule-card,
+.gallery-grid img {
+  transition: 0.35s ease;
+  border: 1px solid rgba(255, 204, 51, 0.25);
+  box-shadow: 0 0 12px rgba(255, 204, 51, 0.08);
+}
+
+.food-card:hover,
+.country-card:hover,
+.speaker-card:hover,
+.schedule-card:hover {
+  border: 1px solid rgba(255, 204, 51, 0.85);
+  box-shadow: 0 0 20px rgba(255, 204, 51, 0.6);
+  transform: translateY(-6px) scale(1.03);
+}
+
+/* GLOW FOR GALLERY IMAGES */
+.gallery-grid img:hover {
+  box-shadow: 0 0 18px rgba(255, 204, 51, 0.6);
+  transform: scale(1.08);
+  border-radius: 8px;
+}
+
+/* GLOW FOR CONTACT FORM */
+.contact-form {
+  transition: 0.35s ease;
+  border: 1px solid rgba(255, 204, 51, 0.25);
+  box-shadow: 0 0 12px rgba(255, 204, 51, 0.10);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.contact-form:hover {
+  border: 1px solid rgba(255, 204, 51, 0.85);
+  box-shadow: 0 0 22px rgba(255, 204, 51, 0.55);
+}
+
+/* PARALLAX HERO EFFECT */
+.hero {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* COUNTRY MINI NAVBAR */
+.country-mini-nav {
+  margin: 20px auto 35px auto;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  max-width: 750px;
+}
+
+.country-mini-nav a {
+  color: #ffcc33;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.country-mini-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background: #ffcc33;
+  transition: 0.3s ease;
+}
+
+.country-mini-nav a:hover {
+  color: #ffffff;
+}
+
+.country-mini-nav a:hover::after {
+  width: 100%;
+}
+.section-title {
+  transition: 0.3s ease;
+}
+.section-title:hover {
+  text-shadow: 0 0 12px #ffcc33, 0 0 20px #ffcc33;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .section {
+    padding: 60px 20px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .country-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .country-mini-nav {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .country-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    height: 80vh;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .back-to-top {
+    bottom: 18px;
+    right: 18px;
+    padding: 8px 12px;
+    font-size: 18px;
+  }
+}
